@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">Marjet</string>
+
+    <!--
+        <string name="next_step">بعدی</string>
+        <string name="submit_form">ذخیره اطلاعات</string>
+        <string name="submit_success_message">اطلاعات با موفقیت ثبت شد</string>
+        <string name="form">فرم</string>
+        <string name="forms">فرم ها</string>
+        <string name="other_forms">سایر فرم‌ها</string>
+        <string name="retry">تلاش مجدد</string>
+        <string name="invoices">فاکتور ها</string>
+        <string name="search_in_invoices">جستجو در فاکتور ها ...</string>
+        <string name="error_loading_data">خطا در بارگذاری اطلاعات</string>
+        <string name="error_fetch_data">خطا در دریافت اطلاعات</string>
+        <string name="error_loading_list">خطا در بارگذاری لیست</string>
+        <string name="error_loading_content">خطا در بارگذاری محتوا</string>
+        <string name="select_person">انتخاب خریدار</string>
+        <string name="select_product">انتخاب محصول</string>
+        <string name="name_or_number">نام یا شماره موبایل</string>
+        <string name="name_or_product_code">نام یا کد محصول</string>
+        <string name="empty_list">نتیجه‌ای یافت نشد</string>
+        <string name="code">کد</string>
+        <string name="price">قیمت</string>
+        <string name="inventory">موجودی</string>
+        <string name="see_details">جهت انتخاب مشخصات ضربه بزنید</string>
+        <string name="date">تاریخ</string>
+        <string name="from_date">از تاریخ</string>
+        <string name="to_date">تا تاریخ</string>
+        <string name="buyer">خریدار</string>
+        <string name="seller">فروشنده</string>
+        <string name="invoice">فاکتور</string>
+        <string name="total_price">مبلغ کل</string>
+        <string name="details">توضیحات</string>
+        <string name="call">تماس</string>
+        <string name="cancel">انصراف</string>
+        <string name="confirm">تأیید</string>
+        <string name="confirm_location">تأیید موقعیت</string>
+        <string name="helper_char_range">تعداد کاراکتر مجاز: %1$s تا %2$s</string>
+        <string name="helper_number_range">بازه عددی مجاز: %1$s تا %2$s</string>
+        <string name="helper_file_size">حداکثر حجم فایل: %1$s مگابایت</string>
+        <string name="unlimited">نامحدود</string>
+        <string name="min_value">کمترین</string>
+        <string name="max_value">بیشترین</string>
+        <string name="select_time">انتخاب زمان</string>
+        <string name="select_customer">انتخاب مشتری</string>
+        <string name="location_empty">موقعیت انتخاب نشده</string>
+        <string name="tap_to_change_location">برای تغییر موقعیت روی نقشه بزنید</string>
+        <string name="location">موقعیت مکانی</string>
+        <string name="select_file">انتخاب فایل</string>
+        <string name="select_date">انتخاب تاریخ</string>
+        <string name="close">بستن</string>
+        <string name="out_of_stock">ناموجود</string>
+        <string name="price_with_currency">%1$s ریال</string>
+        <string name="inventory_with_unit">%1$s %2$s</string>
+        <string name="inventory_no_unit">%1$s</string>
+    -->
+
+
+
+    <!--    content descriptions-->
+<!--    <string name="clear">clear</string>-->
+<!--    <string name="search">search</string>-->
+<!--    <string name="filter">filter</string>-->
+<!--    <string name="check">check</string>-->
+
+
+
+</resources>
